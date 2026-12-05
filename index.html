@@ -17,8 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=202610291503">
-  <link rel="stylesheet" href="assets/css/registro.css?v=202610291503">
+  <link rel="stylesheet" href="assets/css/styles.css?v=202612051200">
 </head>
 <body>
 
@@ -27,7 +26,7 @@
       <a href="#inicio" class="nav__brand" aria-label="Inicio">
         <img src="assets/img/tega-logo.svg" alt="Tega Oil" class="nav__tega">
         <span class="nav__x">×</span>
-        <img src="assets/img/vevil-logo.png?v=202610291503" alt="Vevil" class="nav__vevil">
+        <img src="assets/img/vevil-logo.png?v=202612051200" alt="Vevil" class="nav__vevil">
       </a>
       <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
       <nav class="nav__links" id="navLinks">
@@ -39,7 +38,6 @@
         <a href="#bases">Bases y condiciones</a>
         <a href="#faq">Preguntas</a>
         <a href="en-vivo.html">Sorteo en vivo</a>
-        <a href="#registro" class="only-pre nav__cta">Registrá tu factura</a>
       </nav>
     </div>
   </header>
@@ -62,8 +60,8 @@
         <p class="hero__date only-pre" id="heroDate"></p>
 
         <div class="hero__ctas">
-          <a href="#registro" class="btn btn--primary only-pre">Registrá tu factura</a>
-          <a href="#participar" class="btn btn--ghost only-pre">Cómo participar</a>
+          <a href="#participar" class="btn btn--primary only-pre">Cómo participar</a>
+          <a href="#premios" class="btn btn--ghost only-pre">Ver premios</a>
           <a href="#ganadores" class="btn btn--primary only-winners">Ver ganadores</a>
           <a href="#bases" class="btn btn--ghost only-winners">Bases y condiciones</a>
         </div>
@@ -116,8 +114,8 @@
           </li>
           <li class="step">
             <span class="step__n">03</span>
-            <h3>Registrala en esta web</h3>
-            <p>Subí la foto de tu factura en el formulario de abajo. Podés cargar <strong>1 factura por día</strong>.</p>
+            <h3>Depositala en la urna</h3>
+            <p>Escribí tu nombre, apellido, cédula y teléfono en la factura y depositala en la <strong>urna de la estación donde compraste</strong>.</p>
           </li>
           <li class="step">
             <span class="step__n">04</span>
@@ -125,99 +123,7 @@
             <p id="stepDraw"></p>
           </li>
         </ol>
-        <p class="note center">Cada factura registrada y aprobada es una chance más <strong>por el premio de la sucursal donde compraste</strong>. Participan solo mayores de 18 años.</p>
-      </div>
-    </section>
-
-    <!-- REGISTRO -->
-    <section class="section only-pre" id="registro">
-      <div class="container container--narrow">
-        <div class="section__head">
-          <p class="kicker">Registro</p>
-          <h2>Registrá tu factura</h2>
-          <p class="section__sub">Completá tus datos y subí una foto clara de tu factura de Gs. 100.000 o más.</p>
-        </div>
-
-        <div class="reg" id="reg">
-          <div class="reg__status" id="regStatus" hidden></div>
-
-          <form class="form" id="regForm" novalidate>
-            <div class="form__grid">
-              <label class="field">
-                <span>Nombre</span>
-                <input name="nombre" autocomplete="given-name" required maxlength="80">
-              </label>
-              <label class="field">
-                <span>Apellido</span>
-                <input name="apellido" autocomplete="family-name" required maxlength="80">
-              </label>
-              <label class="field">
-                <span>N° de cédula</span>
-                <input name="ci" inputmode="numeric" autocomplete="off" required maxlength="11" placeholder="Ej. 4.301.064">
-              </label>
-              <label class="field">
-                <span>Teléfono (WhatsApp)</span>
-                <input name="telefono" type="tel" inputmode="tel" autocomplete="tel" required maxlength="16" placeholder="Ej. 0981 123 456">
-              </label>
-              <label class="field">
-                <span>Sucursal donde compraste</span>
-                <select name="sucursal" required><option value="">Elegí una sucursal</option></select>
-                <small class="field__hint" id="sucHint">Participás por el premio de la sucursal donde compraste.</small>
-              </label>
-              <label class="field">
-                <span>Email <small>(opcional)</small></span>
-                <input name="email" type="email" autocomplete="email" maxlength="120">
-              </label>
-            </div>
-
-            <div class="upload" id="upload">
-              <input type="file" name="foto" id="foto" accept="image/*" required>
-              <label for="foto" class="upload__box">
-                <span class="upload__icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 9a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm8-3h-3.2l-1.5-2H8.7L7.2 6H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2Zm-8 12a5.5 5.5 0 1 1 0-11 5.5 5.5 0 0 1 0 11Z"/></svg>
-                </span>
-                <strong>Foto de la factura</strong>
-                <small>Tocá para sacar la foto o elegirla de tu galería. Que se lean bien el monto, la fecha y el número.</small>
-              </label>
-              <div class="upload__preview" id="preview" hidden>
-                <img alt="Vista previa de la factura">
-                <button type="button" class="upload__change" id="changePhoto">Cambiar foto</button>
-              </div>
-            </div>
-
-            <div class="checks">
-              <label class="check"><input type="checkbox" name="mayor" value="1" required><span>Soy mayor de 18 años.</span></label>
-              <label class="check"><input type="checkbox" name="bases" value="1" required><span>Leí y acepto las <a href="#bases">bases y condiciones</a> y las <a href="condiciones.html" target="_blank">condiciones de uso</a>.</span></label>
-              <label class="check"><input type="checkbox" name="datos" value="1" required><span>Autorizo el uso de mis datos para la gestión de este sorteo, según el <a href="condiciones.html#privacidad" target="_blank">aviso de privacidad</a>.</span></label>
-            </div>
-
-            <!-- campo trampa para bots -->
-            <div class="hp" aria-hidden="true"><label>Sitio web <input name="website" tabindex="-1" autocomplete="off"></label></div>
-
-            <p class="form__error" id="regError" role="alert" hidden></p>
-            <button class="btn btn--primary form__submit" id="regSubmit" type="submit">Registrar factura</button>
-            <p class="form__note"><strong>Uso de tus datos:</strong> los usamos solo para verificar tu participación, contactarte si ganás y publicar la lista de ganadores (nombre, apellido y los 3 últimos dígitos de la cédula). No los compartimos con terceros. <a href="condiciones.html#privacidad" target="_blank">Más información</a>.</p>
-          </form>
-
-          <div class="reg__ok" id="regOk" hidden>
-            <div class="reg__check" aria-hidden="true">✓</div>
-            <h3>¡Listo, <span id="okName"></span>!</h3>
-            <p>Tu factura quedó registrada. Tu número de cupón es</p>
-            <p class="reg__num" id="okNum"></p>
-            <p class="muted">Nuestro equipo la va a revisar. Guardá este número. Podés registrar otra factura mañana.</p>
-            <button type="button" class="btn btn--ghost" id="regAgain">Volver</button>
-          </div>
-        </div>
-
-        <details class="mine" id="mine">
-          <summary>Consultar mis participaciones</summary>
-          <form class="mine__form" id="mineForm">
-            <input name="ci" inputmode="numeric" placeholder="N° de cédula" required>
-            <input name="telefono" type="tel" inputmode="tel" placeholder="Teléfono registrado" required>
-            <button class="btn btn--ghost" type="submit">Consultar</button>
-          </form>
-          <div class="mine__out" id="mineOut"></div>
-        </details>
+        <p class="note center">Cada factura de Gs. 100.000 o más depositada en la urna es una chance más <strong>por el premio de la sucursal donde compraste</strong>. Participan solo mayores de 18 años.</p>
       </div>
     </section>
 
@@ -272,7 +178,7 @@
     <div class="container footer__inner">
       <div class="footer__brands">
         <img src="assets/img/tega-logo-white.svg" alt="Tega Oil" class="footer__tega">
-        <img src="assets/img/vevil-logo.png?v=202610291503" alt="Vevil" class="footer__vevil">
+        <img src="assets/img/vevil-logo.png?v=202612051200" alt="Vevil" class="footer__vevil">
       </div>
       <div class="footer__social" id="social"></div>
       <p class="footer__legal" id="footerLegal"></p>
@@ -284,8 +190,7 @@
     <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.8 14.04c-.24.69-1.42 1.32-1.96 1.37-.5.05-1.13.07-1.83-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.02-2.42c.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.24.58.82 2.01.89 2.15.07.15.12.32.02.51-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.75 1.24 1.61 2.01 1.11.99 2.04 1.3 2.33 1.44.29.15.46.12.63-.07.17-.19.73-.85.92-1.15.19-.29.39-.24.66-.15.27.1 1.7.8 1.99.95.29.15.49.22.56.34.07.12.07.69-.17 1.38Z"/></svg>
   </a>
 
-  <script src="assets/js/config.js?v=202610291503"></script>
-  <script src="assets/js/main.js?v=202610291503"></script>
-  <script src="assets/js/registro.js?v=202610291503"></script>
+  <script src="assets/js/config.js?v=202612051200"></script>
+  <script src="assets/js/main.js?v=202612051200"></script>
 </body>
 </html>

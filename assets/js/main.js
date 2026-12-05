@@ -128,8 +128,8 @@
       </ul>`],
     ["5. Sistema de participación", `
       <p>Participan de la promoción todos los clientes que hayan realizado compras por valor de <strong>${esc(C.montoMinimo)} (cien mil guaraníes)</strong>, en cualquiera de los productos comercializados por la Estación de Servicios y con <strong>${esc(C.documentoValido)}</strong>, durante la vigencia de la PROMOCIÓN.</p>
-      <p>Para participar se debe rellenar el formulario de registro en la página web de la empresa (veviltegaoil.com), cargando los datos personales y la foto de la factura. Se permite una carga por cédula de identidad por día. Cada factura registrada y aprobada por el ORGANIZADOR genera un cupón con su número de participación.</p>
-      <p>Cada cupón participa únicamente por el premio asignado a la Estación de Servicios donde se realizó la compra, conforme a la cláusula de Premios y al Anexo de estas bases y condiciones. La sucursal de compra es la que figura en la factura física.</p>`],
+      <p>Para participar, el cliente debe completar en la factura física su nombre, apellido, número de cédula de identidad y teléfono, y depositarla en la urna habilitada en la Estación de Servicios donde realizó la compra. Cada factura depositada que cumpla con estas bases y condiciones constituye un cupón de participación.</p>
+      <p>Cada cupón participa únicamente por el premio asignado a la Estación de Servicios donde se realizó la compra, conforme a la cláusula de Premios y al Anexo de estas bases y condiciones.</p>`],
     ["6. Premios", `
       <p>Durante la PROMOCIÓN serán sorteados los siguientes premios:</p>${premiosList}
       <p>Los bienes serán depositados para su exhibición en las sucursales de:</p>${sucList}`],
@@ -151,7 +151,7 @@
     ["13. Publicidad", `
       <p>El ganador, al momento de aceptar y retirar el premio, otorga de manera gratuita al ORGANIZADOR el derecho a publicitar su nombre e imagen, para la difusión en comerciales de televisión, radio, prensa escrita o redes sociales, por un plazo de 12 meses de finalizada la PROMOCIÓN. Esta cesión de derechos será otorgada al solo efecto de publicitar el resultado de la promoción de referencia, y no será utilizada para otros fines.</p>`],
     ["14. Privacidad", `
-      <p>Los datos personales de los participantes que el ORGANIZADOR reciba o posea serán tratados de acuerdo a la legislación vigente en materia de protección de datos de carácter personal. El ORGANIZADOR se compromete a dar un tratamiento prudente y cuidadoso de los datos entregados por el PARTICIPANTE y almacenados al momento del registro de la PROMOCIÓN. En caso que el registro de participación sea realizado por medios electrónicos, el ORGANIZADOR informará al PARTICIPANTE del uso o destino que hará de la información personal recopilada, mediante mensaje que será publicado en la misma plataforma de registro (ver <a href="condiciones.html#privacidad">Aviso de privacidad</a>).</p>`],
+      <p>Los datos personales de los participantes que el ORGANIZADOR reciba o posea serán tratados de acuerdo a la legislación vigente en materia de protección de datos de carácter personal. El ORGANIZADOR se compromete a dar un tratamiento prudente y cuidadoso de los datos entregados por el PARTICIPANTE y almacenados al momento de su participación en la PROMOCIÓN (ver <a href="condiciones.html#privacidad">Aviso de privacidad</a>).</p>`],
     ["15. Modificaciones", `
       <p>El ORGANIZADOR podrá, previa autorización de CONAJZAR, modificar, extender, ampliar, suspender o cancelar esta PROMOCIÓN cuando circunstancias imprevistas así lo justifiquen. En todos los casos, las modificaciones introducidas deberán ajustarse a la legislación vigente y no afectarán derechos adquiridos.</p>`],
     ["16. Reglamento de la promoción", `
@@ -176,12 +176,11 @@
 
   const faq = [
     ["¿Cuánto tengo que comprar para participar?", `Desde ${esc(C.montoMinimo)} en cualquier producto de las estaciones Tega Oil: combustible, lubricantes o tienda, con factura física.`],
-    ["¿Por qué premio participo?", "Por el premio de la sucursal donde hiciste la compra: cada estación sortea su propio premio entre las facturas registradas de esa sucursal. Por eso es importante elegir bien la sucursal al registrar tu factura."],
-    ["¿Cuántas veces puedo participar?", "Podés registrar una factura por día con tu cédula. Cada factura de Gs. 100.000 o más, registrada y aprobada, es un cupón más para el sorteo."],
-    ["¿Cómo registro mi factura?", "En la sección “Registrá tu factura” de esta página: completás tus datos, sacás una foto clara de la factura y listo. Al terminar recibís tu número de cupón."],
-    ["¿Cómo sé si mi factura fue aprobada?", "Nuestro equipo revisa cada factura. Podés ver el estado en “Consultar mis participaciones”, con tu cédula y el teléfono que registraste."],
+    ["¿Por qué premio participo?", "Por el premio de la sucursal donde hiciste la compra: cada estación sortea su propio premio entre las facturas depositadas en su urna. Por eso tenés que depositar tu factura en la estación donde compraste."],
+    ["¿Cuántas veces puedo participar?", "Todas las veces que quieras: cada factura de Gs. 100.000 o más que deposites en la urna es un cupón más para el sorteo."],
+    ["¿Cómo participo con mi factura?", "Escribí en la factura tu nombre, apellido, número de cédula y teléfono, y depositala en la urna de la estación Tega Oil donde hiciste la compra."],
     ["¿Cuándo y dónde es el sorteo?", `El ${D(C.fechaSorteo, "fecha")}${C.lugarSorteo ? ` en ${esc(C.lugarSorteo)}` : ""}. Lo vas a poder ver en vivo en esta misma página web. La lista de ganadores se publica el ${D(C.listaGanadores, "fecha")}.`],
-    ["¿Cómo me entero si gané?", "Te llamamos al teléfono que registraste dentro de las 48 horas posteriores al sorteo. También publicamos la lista de ganadores (nombre, apellido y los 3 últimos dígitos de la cédula) en esta página y en nuestras redes."],
+    ["¿Cómo me entero si gané?", "Te llamamos al teléfono que escribiste en tu factura dentro de las 48 horas posteriores al sorteo. También publicamos la lista de ganadores (nombre, apellido y los 3 últimos dígitos de la cédula) en esta página y en nuestras redes."],
     ["¿Dónde puedo ver los premios?", "Están en exhibición en nuestras sucursales de San Lorenzo, Barcequillo, Tramo Luque – San Bernardino, Ypacaraí y Coronel Oviedo."],
     ["¿Qué necesito para retirar mi premio?", "Solo tu cédula de identidad. Tenés 60 días hábiles desde el sorteo para retirarlo."]
   ];
