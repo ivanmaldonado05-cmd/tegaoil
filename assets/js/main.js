@@ -179,7 +179,7 @@
     ["¿Por qué premio participo?", "Por el premio de la sucursal donde hiciste la compra: cada estación sortea su propio premio entre las facturas depositadas en su urna. Por eso tenés que depositar tu factura en la estación donde compraste."],
     ["¿Cuántas veces puedo participar?", "Todas las veces que quieras: cada factura de Gs. 100.000 o más que deposites en la urna es un cupón más para el sorteo."],
     ["¿Cómo participo con mi factura?", "Escribí en la factura tu nombre, apellido, número de cédula y teléfono, y depositala en la urna de la estación Tega Oil donde hiciste la compra."],
-    ["¿Cuándo y dónde es el sorteo?", `El ${D(C.fechaSorteo, "fecha")}${C.lugarSorteo ? ` en ${esc(C.lugarSorteo)}` : ""}. Lo vas a poder ver en vivo en esta misma página web. La lista de ganadores se publica el ${D(C.listaGanadores, "fecha")}.`],
+    ["¿Cuándo y dónde es el sorteo?", `El ${D(C.fechaSorteo, "fecha")}${C.lugarSorteo ? ` en ${esc(C.lugarSorteo)}` : ""}. La lista de ganadores se publica el ${D(C.listaGanadores, "fecha")}.`],
     ["¿Cómo me entero si gané?", "Te llamamos al teléfono que escribiste en tu factura dentro de las 48 horas posteriores al sorteo. También publicamos la lista de ganadores (nombre, apellido y los 3 últimos dígitos de la cédula) en esta página y en nuestras redes."],
     ["¿Dónde puedo ver los premios?", "Están en exhibición en nuestras sucursales de San Lorenzo, Barcequillo, Tramo Luque – San Bernardino, Ypacaraí y Coronel Oviedo."],
     ["¿Qué necesito para retirar mi premio?", "Solo tu cédula de identidad. Tenés 60 días hábiles desde el sorteo para retirarlo."]

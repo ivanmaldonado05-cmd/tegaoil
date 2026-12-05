@@ -1,5 +1,4 @@
 User-agent: *
-Disallow: /admin/
-Disallow: /server/
+Disallow:
 
 Sitemap: https://veviltegaoil.com/sitemap.xml

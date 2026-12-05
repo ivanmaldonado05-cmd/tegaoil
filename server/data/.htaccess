@@ -1,3 +1,0 @@
-# Fotos de facturas y datos internos: nunca accesibles por URL (se sirven solo desde la API con sesión de admin)
-Require all denied
-Options -Indexes

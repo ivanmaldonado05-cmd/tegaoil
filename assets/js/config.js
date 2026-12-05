@@ -16,7 +16,7 @@ window.SORTEO = {
   horaSorteo: "",            // ej.: "19:00" — si está vacío, la cuenta regresiva apunta al inicio del día
   listaGanadores: "2027-04-02",
   lugarSorteo: "Avda. Manuel Ortiz Guerrero esquina Puerto Rosario – San Lorenzo",
-  modalidad: "cupones y bolillero electrónico, que será visualizado en tiempo real en la página web de la empresa durante la realización del sorteo y proclamación de los ganadores",
+  modalidad: "la extracción manual de los cupones (facturas) depositados en la urna de cada Estación de Servicios",
 
   // Empresa organizadora
   empresa: {
@@ -42,7 +42,6 @@ window.SORTEO = {
 
   // Premios (punto 4.1). Cada premio se sortea SOLO entre las compras de su sucursal.
   // sucursal: el "nombre" de la lista de sucursales de arriba ("" = todavía sin asignar).
-  // ⚠️ Mantener igual en server/lib.php (TG_PRIZES).
   premios: [
     { etiqueta: "Año 2026", titulo: "Cuadriciclo AU200", detalle: "Color blanco / naranja · Año 2026", imagen: "assets/img/premios/cuadriciclo-au200.jpg", sucursal: "Tramo Luque – San Bernardino" },
     { etiqueta: "Año 2025", titulo: "Moto CF 125", detalle: "Color gris · Año 2025", imagen: "assets/img/premios/moto-cf125-gris.jpg", sucursal: "San Lorenzo" },
@@ -65,5 +64,5 @@ window.SORTEO = {
   ganadores: [
     // { premio: "Cuadriciclo AU200", nombre: "Juan P.", ciudad: "Asunción", foto: "assets/img/ganadores/1.jpg" }
   ],
-  videoSorteo: ""          // URL de YouTube/Instagram del sorteo en vivo (opcional)
+  videoSorteo: ""          // URL de YouTube/Instagram del video del sorteo (opcional)
 };
